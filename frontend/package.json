@@ -30,7 +30,7 @@
     "@angular/build": "^20.0.3",
     "@angular/cli": "^20.0.3",
     "@angular/compiler-cli": "^20.0.0",
-    "@types/jasmine": "~5.1.0",
+    "@types/jasmine": "~7.0.0",
     "@types/luxon": "^3.6.2",
     "jasmine-core": "~5.13.0",
     "karma": "~6.4.0",
